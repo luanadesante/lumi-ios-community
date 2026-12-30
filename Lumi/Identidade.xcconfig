@@ -1,0 +1,2 @@
+LUMI_ID = org.example.lumi.community
+LUMI_GROUP = group.$(LUMI_ID)
