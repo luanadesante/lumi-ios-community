@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+090000000000000000000001 = { isa = PBXFileReference; path = "Painel.swift"; sourceTree = "<group>"; lastKnownFileType = "sourcecode.swift"; };
+091000000000000000000001 = { isa = PBXBuildFile; fileRef = 090000000000000000000001; };
+092000000000000000000001 = { isa = PBXBuildFile; fileRef = 090000000000000000000001; };
+090000000000000000000002 = { isa = PBXFileReference; path = "EditorPainel.swift"; sourceTree = "<group>"; lastKnownFileType = "sourcecode.swift"; };
+091000000000000000000002 = { isa = PBXBuildFile; fileRef = 090000000000000000000002; };
+090000000000000000000003 = { isa = PBXFileReference; path = "Fundos/arte0.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000003 = { isa = PBXBuildFile; fileRef = 090000000000000000000003; };
+092000000000000000000003 = { isa = PBXBuildFile; fileRef = 090000000000000000000003; };
+090000000000000000000004 = { isa = PBXFileReference; path = "Fundos/capa0.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000004 = { isa = PBXBuildFile; fileRef = 090000000000000000000004; };
+092000000000000000000004 = { isa = PBXBuildFile; fileRef = 090000000000000000000004; };
+090000000000000000000005 = { isa = PBXFileReference; path = "Fundos/arte1.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000005 = { isa = PBXBuildFile; fileRef = 090000000000000000000005; };
+092000000000000000000005 = { isa = PBXBuildFile; fileRef = 090000000000000000000005; };
+090000000000000000000006 = { isa = PBXFileReference; path = "Fundos/capa1.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000006 = { isa = PBXBuildFile; fileRef = 090000000000000000000006; };
+092000000000000000000006 = { isa = PBXBuildFile; fileRef = 090000000000000000000006; };
+090000000000000000000007 = { isa = PBXFileReference; path = "Fundos/arte2.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000007 = { isa = PBXBuildFile; fileRef = 090000000000000000000007; };
+092000000000000000000007 = { isa = PBXBuildFile; fileRef = 090000000000000000000007; };
+090000000000000000000008 = { isa = PBXFileReference; path = "Fundos/capa2.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000008 = { isa = PBXBuildFile; fileRef = 090000000000000000000008; };
+092000000000000000000008 = { isa = PBXBuildFile; fileRef = 090000000000000000000008; };
+090000000000000000000009 = { isa = PBXFileReference; path = "Fundos/arte3.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+091000000000000000000009 = { isa = PBXBuildFile; fileRef = 090000000000000000000009; };
+092000000000000000000009 = { isa = PBXBuildFile; fileRef = 090000000000000000000009; };
+09000000000000000000000A = { isa = PBXFileReference; path = "Fundos/capa3.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+09100000000000000000000A = { isa = PBXBuildFile; fileRef = 09000000000000000000000A; };
+09200000000000000000000A = { isa = PBXBuildFile; fileRef = 09000000000000000000000A; };
+09000000000000000000000B = { isa = PBXFileReference; path = "Fundos/arte4.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+09100000000000000000000B = { isa = PBXBuildFile; fileRef = 09000000000000000000000B; };
+09200000000000000000000B = { isa = PBXBuildFile; fileRef = 09000000000000000000000B; };
+09000000000000000000000C = { isa = PBXFileReference; path = "Fundos/capa4.jpg"; sourceTree = "<group>"; lastKnownFileType = "image.jpeg"; };
+09100000000000000000000C = { isa = PBXBuildFile; fileRef = 09000000000000000000000C; };
+09200000000000000000000C = { isa = PBXBuildFile; fileRef = 09000000000000000000000C; };
+08A000000000000000000001 = {
+isa = "PBXFileReference";
+path = "Assets.xcassets";
+sourceTree = "<group>";
+lastKnownFileType = "folder.assetcatalog";
+};
+08A000000000000000000002 = {
+isa = "PBXFileReference";
+path = "Fundos/rubi.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+08A000000000000000000003 = {
+isa = "PBXBuildFile";
+fileRef = "08A000000000000000000001";
+};
+08A000000000000000000004 = {
+isa = "PBXBuildFile";
+fileRef = "08A000000000000000000002";
+};
+D0EA39B1FED64BDE44296835 = {
+isa = "PBXFileReference";
+path = "App.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+D5A41948DE50DB17FB095E0B = {
+isa = "PBXFileReference";
+path = "Widget.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+121BADDDBCBFAA6660212B37 = {
+isa = "PBXFileReference";
+path = "Modelo.swift";
+sourceTree = "<group>";
+lastKnownFileType = "sourcecode.swift";
+};
+B0E1FFB7C771EF456CA9AD7A = {
+isa = "PBXFileReference";
+path = "Grupo.entitlements";
+sourceTree = "<group>";
+lastKnownFileType = "text.plist.entitlements";
+};
+9CDFBD435770B7F5CC9D65DA = {
+isa = "PBXFileReference";
+path = "Lumi.plist";
+sourceTree = "<group>";
+lastKnownFileType = "text.plist.xml";
+};
+A7BC5B75FB24C12F2C33E28A = {
+isa = "PBXFileReference";
+path = "LumiWidget.plist";
+sourceTree = "<group>";
+lastKnownFileType = "text.plist.xml";
+};
+6E5F710EFBDA1B40EF404F34 = {
+isa = "PBXFileReference";
+path = "Identidade.xcconfig";
+sourceTree = "<group>";
+lastKnownFileType = "text.xcconfig";
+};
+318D3EE980989D1C23B2A41F = {
+isa = "PBXFileReference";
+path = "Fundos/p0.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+5897E13F0CE71F376C7368B7 = {
+isa = "PBXFileReference";
+path = "Fundos/p1.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+14C65D921173E329EB8FB163 = {
+isa = "PBXFileReference";
+path = "Fundos/p2.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+4B9C29ED7A192BD85B9FB885 = {
+isa = "PBXFileReference";
+path = "Fundos/p3.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+F64E7BB56EB3B3FB229030DB = {
+isa = "PBXFileReference";
+path = "Fundos/p4.webp";
+sourceTree = "<group>";
+lastKnownFileType = "file";
+};
+A0FE3F0B5D41F12C19A016F0 = {
+isa = "PBXFileReference";
+path = "Lumi.app";
+explicitFileType = "wrapper.application";
+sourceTree = "BUILT_PRODUCTS_DIR";
+includeInIndex = 0;
+};
+8771CF426DA5E39A9142066B = {
+isa = "PBXFileReference";
+path = "LumiWidget.appex";
+explicitFileType = "wrapper.app-extension";
+sourceTree = "BUILT_PRODUCTS_DIR";
+includeInIndex = 0;
+};
+86024CAD1E83101D97359D73 = {
+isa = "PBXGroup";
+children = ("A0FE3F0B5D41F12C19A016F0","8771CF426DA5E39A9142066B",);
+name = "Products";
+sourceTree = "<group>";
+};
+FAD58DE7366495DB4650CFEF = {
+isa = "PBXGroup";
+children = ("090000000000000000000001","090000000000000000000002","090000000000000000000003","090000000000000000000004","090000000000000000000005","090000000000000000000006","090000000000000000000007","090000000000000000000008","090000000000000000000009","09000000000000000000000A","09000000000000000000000B","09000000000000000000000C","08A000000000000000000001","08A000000000000000000002","D0EA39B1FED64BDE44296835","D5A41948DE50DB17FB095E0B","121BADDDBCBFAA6660212B37","B0E1FFB7C771EF456CA9AD7A","9CDFBD435770B7F5CC9D65DA","A7BC5B75FB24C12F2C33E28A","6E5F710EFBDA1B40EF404F34","318D3EE980989D1C23B2A41F","5897E13F0CE71F376C7368B7","14C65D921173E329EB8FB163","4B9C29ED7A192BD85B9FB885","F64E7BB56EB3B3FB229030DB","86024CAD1E83101D97359D73",);
+sourceTree = "<group>";
+};
+431387EB7262E1CFC79B125E = {
+isa = "PBXContainerItemProxy";
+containerPortal = "46F86FAA6BBF9AC94A7E4595";
+proxyType = 1;
+remoteGlobalIDString = "ABCEE70AFF1595EB60CBF0E3";
+remoteInfo = "LumiWidget";
+};
+2254342BECCEAFBD04538E0A = {
+isa = "PBXTargetDependency";
+target = "ABCEE70AFF1595EB60CBF0E3";
+targetProxy = "431387EB7262E1CFC79B125E";
+};
+269605D45C104F12CBCDC8FB = {
+isa = "PBXBuildFile";
+fileRef = "8771CF426DA5E39A9142066B";
+settings = {
+ATTRIBUTES = ("RemoveHeadersOnCopy",);
+};
+};
+12CBA3EE81CF4A793796A51B = {
+isa = "PBXCopyFilesBuildPhase";
+name = "Embed App Extensions";
+files = ("269605D45C104F12CBCDC8FB",);
+dstPath = "";
+dstSubfolderSpec = 13;
+buildActionMask = 2147483647;
+runOnlyForDeploymentPostprocessing = 0;
+};
+4D251ECEEB605C1345425EB5 = {
+isa = "PBXBuildFile";
+fileRef = "121BADDDBCBFAA6660212B37";
+};
+9C51F205C8B5E1CC26654747 = {
+isa = "PBXBuildFile";
+fileRef = "D0EA39B1FED64BDE44296835";
+};
+D88BFB24A4CD63E9E4429104 = {
+isa = "PBXSourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("091000000000000000000001","091000000000000000000002","4D251ECEEB605C1345425EB5","9C51F205C8B5E1CC26654747",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+6F9E152CBFB07E55AAEBE095 = {
+isa = "PBXFrameworksBuildPhase";
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+8529158684E6961962A177F8 = {
+isa = "PBXBuildFile";
+fileRef = "318D3EE980989D1C23B2A41F";
+};
+5BC7AD23EA041984A6210B26 = {
+isa = "PBXBuildFile";
+fileRef = "5897E13F0CE71F376C7368B7";
+};
+54DC2C228670FE89FD5E2023 = {
+isa = "PBXBuildFile";
+fileRef = "14C65D921173E329EB8FB163";
+};
+3326CDE2D7EAE81AEA8A5C30 = {
+isa = "PBXBuildFile";
+fileRef = "4B9C29ED7A192BD85B9FB885";
+};
+620093E6B18EFD636E556182 = {
+isa = "PBXBuildFile";
+fileRef = "F64E7BB56EB3B3FB229030DB";
+};
+69641B7A461AF796D77C5C5E = {
+isa = "PBXResourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("091000000000000000000003","091000000000000000000004","091000000000000000000005","091000000000000000000006","091000000000000000000007","091000000000000000000008","091000000000000000000009","09100000000000000000000A","09100000000000000000000B","09100000000000000000000C","08A000000000000000000003","08A000000000000000000004","8529158684E6961962A177F8","5BC7AD23EA041984A6210B26","54DC2C228670FE89FD5E2023","3326CDE2D7EAE81AEA8A5C30","620093E6B18EFD636E556182",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+675F23F098E972087E2A3FE5 = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+PRODUCT_NAME = "Lumi";
+ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+PRODUCT_BUNDLE_IDENTIFIER = "$(LUMI_ID)";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "Grupo.entitlements";
+INFOPLIST_FILE = "Lumi.plist";
+TARGETED_DEVICE_FAMILY = "1";
+MARKETING_VERSION = "0.9";
+CURRENT_PROJECT_VERSION = "3";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks",);
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+};
+};
+92B59A2CFF3A9DE7F9BEF0A5 = {
+isa = "XCBuildConfiguration";
+name = "Release";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+PRODUCT_NAME = "Lumi";
+ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+PRODUCT_BUNDLE_IDENTIFIER = "$(LUMI_ID)";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "Grupo.entitlements";
+INFOPLIST_FILE = "Lumi.plist";
+TARGETED_DEVICE_FAMILY = "1";
+MARKETING_VERSION = "0.9";
+CURRENT_PROJECT_VERSION = "3";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks",);
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+76217F2120BFB3678FF2B47A = {
+isa = "XCConfigurationList";
+buildConfigurations = ("675F23F098E972087E2A3FE5","92B59A2CFF3A9DE7F9BEF0A5",);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = "Release";
+};
+010D6A16EFD32515E12371CF = {
+isa = "PBXNativeTarget";
+buildConfigurationList = "76217F2120BFB3678FF2B47A";
+buildPhases = ("D88BFB24A4CD63E9E4429104","6F9E152CBFB07E55AAEBE095","69641B7A461AF796D77C5C5E","12CBA3EE81CF4A793796A51B",);
+buildRules = ();
+dependencies = ("2254342BECCEAFBD04538E0A",);
+name = "Lumi";
+productName = "Lumi";
+productReference = "A0FE3F0B5D41F12C19A016F0";
+productType = "com.apple.product-type.application";
+};
+578397C37110239D3FC077C7 = {
+isa = "PBXBuildFile";
+fileRef = "121BADDDBCBFAA6660212B37";
+};
+986B6A3A12A3C9463F9D6571 = {
+isa = "PBXBuildFile";
+fileRef = "D5A41948DE50DB17FB095E0B";
+};
+3C2103BE85A51BBC0CA85B6B = {
+isa = "PBXSourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("092000000000000000000001","578397C37110239D3FC077C7","986B6A3A12A3C9463F9D6571",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+633B48EE66859EDDB4C72D28 = {
+isa = "PBXFrameworksBuildPhase";
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+9717D5385004A4093DF352B8 = {
+isa = "PBXBuildFile";
+fileRef = "318D3EE980989D1C23B2A41F";
+};
+1F1509D3F6003A08CE95FAA3 = {
+isa = "PBXBuildFile";
+fileRef = "5897E13F0CE71F376C7368B7";
+};
+113C46F57EDA42466F34303D = {
+isa = "PBXBuildFile";
+fileRef = "14C65D921173E329EB8FB163";
+};
+8C2332454B81A73AFD4DE730 = {
+isa = "PBXBuildFile";
+fileRef = "4B9C29ED7A192BD85B9FB885";
+};
+EEF34779D496EA982A6ED41D = {
+isa = "PBXBuildFile";
+fileRef = "F64E7BB56EB3B3FB229030DB";
+};
+56A06E2674FD0E81AE5F88B0 = {
+isa = "PBXResourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("092000000000000000000003","092000000000000000000004","092000000000000000000005","092000000000000000000006","092000000000000000000007","092000000000000000000008","092000000000000000000009","09200000000000000000000A","09200000000000000000000B","09200000000000000000000C","9717D5385004A4093DF352B8","1F1509D3F6003A08CE95FAA3","113C46F57EDA42466F34303D","8C2332454B81A73AFD4DE730","EEF34779D496EA982A6ED41D",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+21BA358348F23916B42729EE = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+PRODUCT_NAME = "LumiWidget";
+PRODUCT_BUNDLE_IDENTIFIER = "$(LUMI_ID).widget";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "Grupo.entitlements";
+INFOPLIST_FILE = "LumiWidget.plist";
+TARGETED_DEVICE_FAMILY = "1";
+MARKETING_VERSION = "0.9";
+CURRENT_PROJECT_VERSION = "3";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+APPLICATION_EXTENSION_API_ONLY = "YES";
+SKIP_INSTALL = "YES";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+};
+};
+3BC11C67D19E18E9168A707B = {
+isa = "XCBuildConfiguration";
+name = "Release";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+PRODUCT_NAME = "LumiWidget";
+PRODUCT_BUNDLE_IDENTIFIER = "$(LUMI_ID).widget";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "Grupo.entitlements";
+INFOPLIST_FILE = "LumiWidget.plist";
+TARGETED_DEVICE_FAMILY = "1";
+MARKETING_VERSION = "0.9";
+CURRENT_PROJECT_VERSION = "3";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks","@executable_path/../../Frameworks",);
+APPLICATION_EXTENSION_API_ONLY = "YES";
+SKIP_INSTALL = "YES";
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+B7740C47154CFB53A81E828F = {
+isa = "XCConfigurationList";
+buildConfigurations = ("21BA358348F23916B42729EE","3BC11C67D19E18E9168A707B",);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = "Release";
+};
+ABCEE70AFF1595EB60CBF0E3 = {
+isa = "PBXNativeTarget";
+buildConfigurationList = "B7740C47154CFB53A81E828F";
+buildPhases = ("3C2103BE85A51BBC0CA85B6B","633B48EE66859EDDB4C72D28","56A06E2674FD0E81AE5F88B0",);
+buildRules = ();
+dependencies = ();
+name = "LumiWidget";
+productName = "LumiWidget";
+productReference = "8771CF426DA5E39A9142066B";
+productType = "com.apple.product-type.app-extension";
+};
+59233E4D684FB5A1A72525B8 = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = "YES";
+ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+};
+};
+8D5ED1041709BB7FC1DE2B10 = {
+isa = "XCBuildConfiguration";
+name = "Release";
+baseConfigurationReference = "6E5F710EFBDA1B40EF404F34";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = "YES";
+ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+};
+};
+5A824FE7C5269F7196E97B30 = {
+isa = "XCConfigurationList";
+buildConfigurations = ("59233E4D684FB5A1A72525B8","8D5ED1041709BB7FC1DE2B10",);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = "Release";
+};
+46F86FAA6BBF9AC94A7E4595 = {
+isa = "PBXProject";
+attributes = {
+BuildIndependentTargetsInParallel = "YES";
+TargetAttributes = {
+010D6A16EFD32515E12371CF = {
+SystemCapabilities = {
+com.apple.ApplicationGroups.iOS = {
+enabled = 1;
+};
+};
+};
+ABCEE70AFF1595EB60CBF0E3 = {
+SystemCapabilities = {
+com.apple.ApplicationGroups.iOS = {
+enabled = 1;
+};
+};
+};
+};
+};
+buildConfigurationList = "5A824FE7C5269F7196E97B30";
+compatibilityVersion = "Xcode 14.0";
+developmentRegion = "pt-BR";
+knownRegions = ("pt-BR","en","Base",);
+mainGroup = "FAD58DE7366495DB4650CFEF";
+productRefGroup = "86024CAD1E83101D97359D73";
+projectDirPath = "";
+projectRoot = "";
+targets = ("010D6A16EFD32515E12371CF","ABCEE70AFF1595EB60CBF0E3",);
+};
+};
+rootObject = "46F86FAA6BBF9AC94A7E4595";
+}
