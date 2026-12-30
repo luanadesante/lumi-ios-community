@@ -1,0 +1,77 @@
+name: Lumi iPhone
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: 'Xcode 27 (XL vertical) ou alternativa Grande'
+        type: choice
+        default: xcode-27
+        options:
+          - xcode-27
+          - macos-15-intel
+permissions:
+  contents: read
+jobs:
+  compilar:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Preparar Lumi 0.9
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd Lumi
+          plutil -lint Lumi.plist LumiWidget.plist Grupo.entitlements
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+          xcodebuild -list -project Lumi.xcodeproj
+      - name: Compilar app e extensao para iPhone
+        shell: bash
+        env:
+          RUNNER_ESCOLHIDO: ${{ inputs.runner }}
+        run: |
+          set -euo pipefail
+          sdk="$(xcrun --sdk iphoneos --show-sdk-version)"
+          flags=('SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited)')
+          if [[ "${sdk%%.*}" -ge 27 ]]; then
+            flags=('SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) LUMI_XL')
+          elif [[ "$RUNNER_ESCOLHIDO" == "xcode-27" ]]; then
+            echo "O runner nao disponibilizou o SDK iOS 27."
+            exit 1
+          else
+            echo "SDK anterior: widget Grande, sem XL vertical."
+          fi
+          xcodebuild -project Lumi/Lumi.xcodeproj -target Lumi \
+            -configuration Debug -sdk iphoneos ARCHS=arm64 ONLY_ACTIVE_ARCH=NO \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            CONFIGURATION_BUILD_DIR="$RUNNER_TEMP/lumi-build" "${flags[@]}" build
+          test -x "$RUNNER_TEMP/lumi-build/Lumi.app/Lumi"
+          test -x "$RUNNER_TEMP/lumi-build/Lumi.app/PlugIns/LumiWidget.appex/LumiWidget"
+      - name: Empacotar IPA para AltStore
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p Payload
+          cp -R "$RUNNER_TEMP/lumi-build/Lumi.app" Payload/
+          python3 - <<'PY'
+          import plistlib
+          from pathlib import Path
+          app = Path("Payload/Lumi.app")
+          info = plistlib.loads((app/"Info.plist").read_bytes())
+          grupo = info["LumiGroup"]
+          ent = {"com.apple.security.application-groups": [grupo]}
+          Path("assinatura.plist").write_bytes(plistlib.dumps(ent))
+          PY
+          codesign --force --sign - --entitlements assinatura.plist Payload/Lumi.app/PlugIns/LumiWidget.appex
+          codesign --force --sign - --entitlements assinatura.plist Payload/Lumi.app
+          zip -qry Lumi.ipa Payload
+      - name: Guardar IPA de teste por 1 dia
+        uses: actions/upload-artifact@v4
+        with:
+          name: lumi-community-ipa
+          path: Lumi.ipa
+          retention-days: 1
+          if-no-files-found: error
